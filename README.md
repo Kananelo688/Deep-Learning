@@ -1,8 +1,16 @@
-# Deep Learning
+# Deep Learning from First Principles
 
-In this repository, I experiment with different archituctures of Neural Networks trying to understanding thier underlying structures, thier strengths, and limitations. Most of the architectures here are implemented from scratch (first principles). 
-I am experimenting with these architcures both in Python and C++, and all are implemented using PyTorch. If you want to contribute, I would glad for you to send me a message! Its primary for those who want to understand Deep Neural Networks from ground up.
+This repository is my personal sandbox for exploring and understanding deep neural network architectures — not just *using* them, but truly understanding how they work from the ground up.
 
-like instead of torch::nn::Transformer, I build the transformer from first principles implement the self-attention equations, from ground up all the way to multi-head attention and transformer blocks!. If you want scalable Neural Networks (For large systems, then this is not for you, sorry!), here
-we do research on deep neural networks!. For example, how does cross-attention differ from self-attention, in terms of contextual representation. The applications of Neural Networks I consider here specifically are: Natural Language Processing(NLP), 
-Computer Vision(CV), and more taskes will be added as time goes by!
+Most architectures here are implemented from scratch, meaning no high-level abstractions. For example, instead of reaching for `torch.nn.Transformer`, I manually implement the self-attention equations, build up through multi-head attention, and assemble full transformer blocks piece by piece. The goal is clarity over convenience.
+
+All implementations are built using **PyTorch**, and experiments are written in both **Python** and **C++** — giving a low-level perspective that goes beyond typical Python-only deep learning repos.
+
+Current areas of focus include:
+- **Natural Language Processing (NLP)**
+- **Computer Vision (CV)**
+- *(more to come as the repo grows)*
+
+> **Heads up:** This repo is research-oriented and educational. If you're looking for production-ready or scalable neural network solutions, this probably isn't what you need — but if you want to genuinely understand what's happening inside these models, you're in the right place.
+
+Contributions and questions are always welcome — feel free to reach out!
